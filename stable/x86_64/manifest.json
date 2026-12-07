@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "serial": 1,
+  "generated": "2026-12-07T07:58:06Z",
+  "expires": "2026-12-21T07:58:06Z",
+  "channel": "stable",
+  "arch": "x86_64",
+  "delegation": {
+    "key": "a096e27308b1e5145f4874957bed3e868a92f596a1e124949860b90386de9048",
+    "serial": 1,
+    "expires": "2027-12-07T07:57:36Z",
+    "signature": "317aaf67156de27a8a8c563f7101d39d1b016cc02ef2a0315d03ed1996d0e8f30662b86ece472b4a1eb87c8e7f8387d291c37125bb245678632d9517586d920c"
+  },
+  "releases": [
+    {
+      "version": "0.1.0-alpha.1",
+      "date": "2026-12-07",
+      "notes": "https://github.com/uqlock/browser/releases/tag/v0.1.0-alpha.1",
+      "minimum": "0.1.0-alpha.1",
+      "artifacts": [
+        {
+          "kind": "tarball",
+          "file": "nyzuri-browser-0.1.0-alpha.1-x86_64.tar.zst",
+          "size": 164488916,
+          "sha256": "d3780cf8dde72f756b77023593289e8c883952cf7f2019c153962b483825b2fb"
+        },
+        {
+          "kind": "deb",
+          "file": "nyzuri-browser-0.1.0-alpha.1-x86_64.deb",
+          "size": 156756020,
+          "sha256": "47bae12745ec920f096f034efa86ea12c378767cbfbdadd523d6c1f29534059c"
+        },
+        {
+          "kind": "rpm",
+          "file": "nyzuri-browser-0.1.0-alpha.1-x86_64.rpm",
+          "size": 164245993,
+          "sha256": "cd2fa1e14965ae5da971a8d60d23cceb97f296aad14154bff4a0b792f2f3d3d5"
+        },
+        {
+          "kind": "appimage",
+          "file": "nyzuri-browser-0.1.0-alpha.1-x86_64.AppImage",
+          "size": 218925560,
+          "sha256": "287cc156fdab6cff25e6c5aea36f33c3176f35246247e3a9b4faaeb2a9d0eae6"
+        }
+      ]
+    }
+  ]
+}
